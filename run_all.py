@@ -1,4 +1,3 @@
-"""Run every experiment; write figures/*.png and results.json.   Usage: python run_all.py"""
 import json
 import os
 import numpy as np
