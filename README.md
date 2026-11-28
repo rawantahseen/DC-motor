@@ -4,9 +4,6 @@ A simulation study of speed control for an armature-controlled DC motor. Three c
 designed, compared under noise, a voltage limit and a load disturbance, and tested for robustness
 to parameter variation. The model parameters are also identified from noisy data.
 
-This is a **simulation-only** project written in Python (NumPy, SciPy, Matplotlib). There is no
-hardware and no Simulink model, and the motor parameters are plausible values for a small 12 V
-motor, not measurements.
 
 ![Nominal comparison](figures/fig1_nominal_comparison.png)
 
