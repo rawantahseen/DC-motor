@@ -73,10 +73,4 @@ DC_motor_control_report.pdf   short report
 figures/                      plots (fig1 to fig7)
 ```
 
-## Limitations
 
-- Simulation only; parameters are plausible, not measured, and the identification uses synthetic data.
-- There is no current limiter, so the start-up current peaks near the 10 A stall value; a real drive
-  would add a current loop or limit.
-- Gaussian sensor noise only; quantisation, delay, Coulomb friction and other nonlinearities are not modelled.
-- The robustness test varies motor parameters only, and the PID and LQR were not tuned by the same procedure.
